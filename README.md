@@ -54,7 +54,7 @@ src/
 
 Clone repository
 
-git clone https://github.com/YOUR_USERNAME/HospitalManagementSystem.git
+git clone https://github.com/VeereshVM2000/HospitalManagementSystem.git
 cd HospitalManagementSystem
 
 
